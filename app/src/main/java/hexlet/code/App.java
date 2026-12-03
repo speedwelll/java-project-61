@@ -1,7 +1,29 @@
 package hexlet.code;
 
+import java.util.Scanner;
+
 public class App {
     public static void main(String[] args) {
-        System.out.println("Welcome to the Brain Games!");
+        Scanner scan = new Scanner(System.in);
+        while (true) {
+            System.out.print(
+                    """
+                    Please enter the game number and press Enter.
+                    1 - Greet
+                    2 - Even
+                    0 - Exit
+                    """);
+            System.out.print("Your choice: ");
+            int choice = scan.nextInt();
+
+            switch (choice) {
+                case 0 -> {
+                    return;
+                }
+                case 1 -> Cli.greet();
+                case 2 -> Even.gameEven(scan);
+                default -> System.out.println("There is no such choice");
+            }
+        }
     }
 }
