@@ -40,3 +40,7 @@ cd java-project-61
 ### Even game demonstration
 
 [Аскинема игры на четность.](https://asciinema.org/a/MrEzJ8GVoMr5qA24)
+
+### Calc game demonstration
+
+[Аскинема игры калькулятор.](https://asciinema.org/a/nF7mBnc2yVJ6QE8S)
