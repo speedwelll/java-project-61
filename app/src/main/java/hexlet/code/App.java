@@ -1,5 +1,7 @@
 package hexlet.code;
 
+import hexlet.code.games.Calc;
+import hexlet.code.games.Even;
 import java.util.Scanner;
 
 public class App {
@@ -11,6 +13,7 @@ public class App {
                     Please enter the game number and press Enter.
                     1 - Greet
                     2 - Even
+                    3 - Calc
                     0 - Exit
                     """);
             System.out.print("Your choice: ");
@@ -22,6 +25,7 @@ public class App {
                 }
                 case 1 -> Cli.greet();
                 case 2 -> Even.gameEven(scan);
+                case 3 -> Calc.gameCalc(scan);
                 default -> System.out.println("There is no such choice");
             }
         }
