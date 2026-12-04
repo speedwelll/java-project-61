@@ -39,4 +39,4 @@ cd java-project-61
 
 ### Even game demonstration
 
-[![asciicast](https://asciinema.org/a/MrEzJ8GVoMr5qA24.svg)](https://asciinema.org/a/MrEzJ8GVoMr5qA24)
+[![asciicast](https://asciinema.org/a/MrEzJ8GVoMr5qA24.svg?v=2)](https://asciinema.org/a/MrEzJ8GVoMr5qA24)
