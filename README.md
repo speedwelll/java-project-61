@@ -44,3 +44,7 @@ cd java-project-61
 ### Calc game demonstration
 
 [Аскинема игры калькулятор.](https://asciinema.org/a/nF7mBnc2yVJ6QE8S)
+
+### GCD game demonstration
+
+[Аскинема игры НОД.](https://asciinema.org/a/9sqTOeFC72lldzTk)
