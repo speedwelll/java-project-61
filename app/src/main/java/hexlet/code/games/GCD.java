@@ -16,10 +16,9 @@ public class GCD {
             int maxMultiplier = MAX_NUMBER / divisor;
             int randomNumber1 = ThreadLocalRandom.current().nextInt(2, maxMultiplier + 1) * divisor;
             int randomNumber2 = ThreadLocalRandom.current().nextInt(2, maxMultiplier + 1) * divisor;
-            int temp = 0;
             questions[i] = randomNumber1 + " " + randomNumber2;
             while (randomNumber2 > 0) {
-                temp = randomNumber1 % randomNumber2;
+                int temp = randomNumber1 % randomNumber2;
                 randomNumber1 = randomNumber2;
                 randomNumber2 = temp;
             }
