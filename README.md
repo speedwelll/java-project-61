@@ -37,14 +37,9 @@ cd java-project-61
 
 [Хекслет](https://ru.hexlet.io/) — школа программирования: авторские программы обучения с практикой, поддержкой наставников и реальными проектами, которые остаются в резюме. Этот репозиторий — один из таких проектов.
 
-### Even game demonstration
+## Аскинемы игр
 
-[Аскинема игры на четность.](https://asciinema.org/a/MrEzJ8GVoMr5qA24)
-
-### Calc game demonstration
-
-[Аскинема игры калькулятор.](https://asciinema.org/a/nF7mBnc2yVJ6QE8S)
-
-### GCD game demonstration
-
-[Аскинема игры НОД.](https://asciinema.org/a/9sqTOeFC72lldzTk)
+- [Аскинема игры на "четность".](https://asciinema.org/a/MrEzJ8GVoMr5qA24)
+- [Аскинема игры "калькулятор".](https://asciinema.org/a/nF7mBnc2yVJ6QE8S)
+- [Аскинема игры "НОД".](https://asciinema.org/a/9sqTOeFC72lldzTk)
+- [Аскинема игры "прогрессия".](https://asciinema.org/a/IWfCukk1QnBbkKe2)
