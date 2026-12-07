@@ -43,3 +43,4 @@ cd java-project-61
 - [Аскинема игры "калькулятор".](https://asciinema.org/a/nF7mBnc2yVJ6QE8S)
 - [Аскинема игры "НОД".](https://asciinema.org/a/9sqTOeFC72lldzTk)
 - [Аскинема игры "прогрессия".](https://asciinema.org/a/IWfCukk1QnBbkKe2)
+- [Аскинема игры "простое ли число?".](https://asciinema.org/a/PELz2rBlNQwo2ENJ)
