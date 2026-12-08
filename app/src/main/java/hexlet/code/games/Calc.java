@@ -4,6 +4,16 @@ import hexlet.code.Engine;
 import java.util.concurrent.ThreadLocalRandom;
 
 public class Calc {
+
+    public static int calculate(int a, int b, String operation) {
+        return switch (operation) {
+            case "+" -> a + b;
+            case "-" -> a - b;
+            case "*" -> a * b;
+            default -> throw new IllegalArgumentException("Unknown operator");
+        };
+    }
+
     public static void gameCalc() {
         final int MAX_NUMBER_FOR_MULTIPLICATION = 11;
         final int FIRST_MAX_NUMBER_FOR_MULTIPLICATION = 20;
@@ -18,7 +28,8 @@ public class Calc {
             int randomNumber1;
             int randomNumber2;
             int randomOperation = ThreadLocalRandom.current().nextInt(0, operations.length);
-            if (operations[2].equals(operations[randomOperation])) {
+            String operation = operations[randomOperation];
+            if (operation.equals("*")) {
                 randomNumber1 =
                         ThreadLocalRandom.current()
                                 .nextInt(2, FIRST_MAX_NUMBER_FOR_MULTIPLICATION + 1);
@@ -28,17 +39,8 @@ public class Calc {
                 randomNumber1 = ThreadLocalRandom.current().nextInt(0, MAX_NUMBER + 1);
                 randomNumber2 = ThreadLocalRandom.current().nextInt(0, MAX_NUMBER + 1);
             }
-            questionsAndAnswers[i][0] =
-                    String.valueOf(randomNumber1)
-                            + " "
-                            + operations[randomOperation]
-                            + " "
-                            + String.valueOf(randomNumber2);
-            switch (randomOperation) {
-                case 0 -> questionsAndAnswers[i][1] = randomNumber1 + randomNumber2 + "";
-                case 1 -> questionsAndAnswers[i][1] = randomNumber1 - randomNumber2 + "";
-                case 2 -> questionsAndAnswers[i][1] = randomNumber1 * randomNumber2 + "";
-            }
+            questionsAndAnswers[i][0] = randomNumber1 + " " + operation + " " + randomNumber2;
+            questionsAndAnswers[i][1] = calculate(randomNumber1, randomNumber2, operation) + "";
         }
         Engine.runGame(rules, questionsAndAnswers);
     }

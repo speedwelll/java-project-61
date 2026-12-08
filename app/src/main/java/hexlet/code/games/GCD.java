@@ -4,6 +4,16 @@ import hexlet.code.Engine;
 import java.util.concurrent.ThreadLocalRandom;
 
 public class GCD {
+
+    public static int calculateGCD(int a, int b) {
+        while (b > 0) {
+            int temp = a % b;
+            a = b;
+            b = temp;
+        }
+        return a;
+    }
+
     public static void gameGCD() {
         final int MAX_NUMBER = 100;
         final int MAX_DIVISOR = 20;
@@ -15,12 +25,7 @@ public class GCD {
             int randomNumber1 = ThreadLocalRandom.current().nextInt(2, maxMultiplier + 1) * divisor;
             int randomNumber2 = ThreadLocalRandom.current().nextInt(2, maxMultiplier + 1) * divisor;
             questionsAndAnswers[i][0] = randomNumber1 + " " + randomNumber2;
-            while (randomNumber2 > 0) {
-                int temp = randomNumber1 % randomNumber2;
-                randomNumber1 = randomNumber2;
-                randomNumber2 = temp;
-            }
-            questionsAndAnswers[i][1] = randomNumber1 + "";
+            questionsAndAnswers[i][1] = calculateGCD(randomNumber1, randomNumber2) + "";
         }
         Engine.runGame(rules, questionsAndAnswers);
     }
