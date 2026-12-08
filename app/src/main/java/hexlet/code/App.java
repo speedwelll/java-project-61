@@ -23,11 +23,11 @@ public class App {
         switch (choice) {
             case 0 -> {}
             case 1 -> Cli.greet();
-            case 2 -> Even.gameEven(scan);
-            case 3 -> Calc.gameCalc(scan);
-            case 4 -> GCD.gameGCD(scan);
-            case 5 -> Progression.gameProgression(scan);
-            case 6 -> Prime.gamePrime(scan);
+            case 2 -> Even.gameEven();
+            case 3 -> Calc.gameCalc();
+            case 4 -> GCD.gameGCD();
+            case 5 -> Progression.gameProgression();
+            case 6 -> Prime.gamePrime();
             default -> System.out.println("There is no such choice");
         }
     }

@@ -1,7 +1,6 @@
 package hexlet.code.games;
 
 import hexlet.code.Engine;
-import java.util.Scanner;
 import java.util.concurrent.ThreadLocalRandom;
 
 public class Prime {
@@ -25,7 +24,7 @@ public class Prime {
         return true;
     }
 
-    public static void gamePrime(Scanner scan) {
+    public static void gamePrime() {
         final int MAX_NUMBER = 100;
         String rules = "Answer 'yes' if given number is prime. Otherwise answer 'no'.";
         String[] answers = new String[Engine.ROUNDS_COUNT];
@@ -35,6 +34,6 @@ public class Prime {
             questions[i] = randomNumber + "";
             answers[i] = isPrime(randomNumber) ? "yes" : "no";
         }
-        Engine.runGame(scan, rules, questions, answers);
+        Engine.runGame(rules, questions, answers);
     }
 }

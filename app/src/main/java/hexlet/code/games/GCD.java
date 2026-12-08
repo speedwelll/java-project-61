@@ -1,11 +1,10 @@
 package hexlet.code.games;
 
 import hexlet.code.Engine;
-import java.util.Scanner;
 import java.util.concurrent.ThreadLocalRandom;
 
 public class GCD {
-    public static void gameGCD(Scanner scan) {
+    public static void gameGCD() {
         final int MAX_NUMBER = 100;
         final int MAX_DIVISOR = 20;
         String rules = "Find the greatest common divisor of given numbers.";
@@ -24,6 +23,6 @@ public class GCD {
             }
             answers[i] = randomNumber1 + "";
         }
-        Engine.runGame(scan, rules, questions, answers);
+        Engine.runGame(rules, questions, answers);
     }
 }

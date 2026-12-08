@@ -5,16 +5,17 @@ import java.util.Scanner;
 public class Engine {
     public static final int ROUNDS_COUNT = 3;
 
-    public static void runGame(Scanner scan, String rules, String[] questions, String[] answers) {
+    public static void runGame(String rules, String[] questions, String[] answers) {
+        Scanner scanner = new Scanner(System.in);
         System.out.println("Welcome to the Brain Games!");
         System.out.print("May I have your name? ");
-        String name = scan.next();
+        String name = scanner.next();
         System.out.println("Hello, " + name + "!");
         System.out.println(rules);
         for (var i = 0; i < ROUNDS_COUNT; i++) {
             System.out.println("Question: " + questions[i]);
             System.out.print("Your answer: ");
-            String answer = scan.next();
+            String answer = scanner.next();
             if (answers[i].equals(answer)) {
                 System.out.println("Correct!");
             } else {

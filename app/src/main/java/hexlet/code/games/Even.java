@@ -1,11 +1,10 @@
 package hexlet.code.games;
 
 import hexlet.code.Engine;
-import java.util.Scanner;
 import java.util.concurrent.ThreadLocalRandom;
 
 public class Even {
-    public static void gameEven(Scanner scan) {
+    public static void gameEven() {
         final int MAX_NUMBER = 100;
         String rules = "Answer 'yes' if the number is even, otherwise answer 'no'.";
         String[] answers = new String[Engine.ROUNDS_COUNT];
@@ -19,6 +18,6 @@ public class Even {
                 answers[i] = "no";
             }
         }
-        Engine.runGame(scan, rules, questions, answers);
+        Engine.runGame(rules, questions, answers);
     }
 }

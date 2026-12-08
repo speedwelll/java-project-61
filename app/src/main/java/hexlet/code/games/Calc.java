@@ -1,11 +1,10 @@
 package hexlet.code.games;
 
 import hexlet.code.Engine;
-import java.util.Scanner;
 import java.util.concurrent.ThreadLocalRandom;
 
 public class Calc {
-    public static void gameCalc(Scanner scan) {
+    public static void gameCalc() {
         final int MAX_NUMBER_FOR_MULTIPLICATION = 11;
         final int FIRST_MAX_NUMBER_FOR_MULTIPLICATION = 20;
         final int MAX_NUMBER = 100;
@@ -42,6 +41,6 @@ public class Calc {
                 case 2 -> answers[i] = randomNumber1 * randomNumber2 + "";
             }
         }
-        Engine.runGame(scan, rules, questions, answers);
+        Engine.runGame(rules, questions, answers);
     }
 }

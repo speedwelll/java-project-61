@@ -1,7 +1,6 @@
 package hexlet.code.games;
 
 import hexlet.code.Engine;
-import java.util.Scanner;
 import java.util.concurrent.ThreadLocalRandom;
 
 public class Progression {
@@ -15,7 +14,7 @@ public class Progression {
         return questions;
     }
 
-    public static void gameProgression(Scanner scan) {
+    public static void gameProgression() {
         String rules = "What number is missing in the progression?";
         String[] answers = new String[Engine.ROUNDS_COUNT];
         String[] result = new String[Engine.ROUNDS_COUNT];
@@ -28,6 +27,6 @@ public class Progression {
             questions[skip] = "..";
             result[i] = String.join(" ", questions);
         }
-        Engine.runGame(scan, rules, result, answers);
+        Engine.runGame(rules, result, answers);
     }
 }
