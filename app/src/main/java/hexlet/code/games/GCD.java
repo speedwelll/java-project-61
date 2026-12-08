@@ -8,21 +8,20 @@ public class GCD {
         final int MAX_NUMBER = 100;
         final int MAX_DIVISOR = 20;
         String rules = "Find the greatest common divisor of given numbers.";
-        String[] answers = new String[Engine.ROUNDS_COUNT];
-        String[] questions = new String[Engine.ROUNDS_COUNT];
+        String[][] questionsAndAnswers = new String[Engine.ROUNDS_COUNT][2];
         for (var i = 0; i < Engine.ROUNDS_COUNT; i++) {
             int divisor = ThreadLocalRandom.current().nextInt(1, MAX_DIVISOR + 1);
             int maxMultiplier = MAX_NUMBER / divisor;
             int randomNumber1 = ThreadLocalRandom.current().nextInt(2, maxMultiplier + 1) * divisor;
             int randomNumber2 = ThreadLocalRandom.current().nextInt(2, maxMultiplier + 1) * divisor;
-            questions[i] = randomNumber1 + " " + randomNumber2;
+            questionsAndAnswers[i][0] = randomNumber1 + " " + randomNumber2;
             while (randomNumber2 > 0) {
                 int temp = randomNumber1 % randomNumber2;
                 randomNumber1 = randomNumber2;
                 randomNumber2 = temp;
             }
-            answers[i] = randomNumber1 + "";
+            questionsAndAnswers[i][1] = randomNumber1 + "";
         }
-        Engine.runGame(rules, questions, answers);
+        Engine.runGame(rules, questionsAndAnswers);
     }
 }

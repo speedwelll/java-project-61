@@ -16,17 +16,16 @@ public class Progression {
 
     public static void gameProgression() {
         String rules = "What number is missing in the progression?";
-        String[] answers = new String[Engine.ROUNDS_COUNT];
-        String[] result = new String[Engine.ROUNDS_COUNT];
+        String[][] questionsAndAnswers = new String[Engine.ROUNDS_COUNT][2];
         for (var i = 0; i < Engine.ROUNDS_COUNT; i++) {
             int start = ThreadLocalRandom.current().nextInt(2, 20 + 1);
             int step = ThreadLocalRandom.current().nextInt(2, 13 + 1);
             int skip = ThreadLocalRandom.current().nextInt(3, 8 + 1);
             String[] questions = createProgression(start, step);
-            answers[i] = questions[skip];
+            questionsAndAnswers[i][1] = questions[skip];
             questions[skip] = "..";
-            result[i] = String.join(" ", questions);
+            questionsAndAnswers[i][0] = String.join(" ", questions);
         }
-        Engine.runGame(rules, result, answers);
+        Engine.runGame(rules, questionsAndAnswers);
     }
 }

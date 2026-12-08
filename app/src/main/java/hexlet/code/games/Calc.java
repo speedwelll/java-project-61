@@ -9,8 +9,7 @@ public class Calc {
         final int FIRST_MAX_NUMBER_FOR_MULTIPLICATION = 20;
         final int MAX_NUMBER = 100;
         String rules = "What is the result of the expression?";
-        String[] answers = new String[Engine.ROUNDS_COUNT];
-        String[] questions = new String[Engine.ROUNDS_COUNT];
+        String[][] questionsAndAnswers = new String[Engine.ROUNDS_COUNT][2];
         String[] operations = new String[3];
         operations[0] = "+";
         operations[1] = "-";
@@ -29,18 +28,18 @@ public class Calc {
                 randomNumber1 = ThreadLocalRandom.current().nextInt(0, MAX_NUMBER + 1);
                 randomNumber2 = ThreadLocalRandom.current().nextInt(0, MAX_NUMBER + 1);
             }
-            questions[i] =
+            questionsAndAnswers[i][0] =
                     String.valueOf(randomNumber1)
                             + " "
                             + operations[randomOperation]
                             + " "
                             + String.valueOf(randomNumber2);
             switch (randomOperation) {
-                case 0 -> answers[i] = randomNumber1 + randomNumber2 + "";
-                case 1 -> answers[i] = randomNumber1 - randomNumber2 + "";
-                case 2 -> answers[i] = randomNumber1 * randomNumber2 + "";
+                case 0 -> questionsAndAnswers[i][1] = randomNumber1 + randomNumber2 + "";
+                case 1 -> questionsAndAnswers[i][1] = randomNumber1 - randomNumber2 + "";
+                case 2 -> questionsAndAnswers[i][1] = randomNumber1 * randomNumber2 + "";
             }
         }
-        Engine.runGame(rules, questions, answers);
+        Engine.runGame(rules, questionsAndAnswers);
     }
 }

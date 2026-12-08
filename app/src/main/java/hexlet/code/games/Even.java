@@ -7,17 +7,16 @@ public class Even {
     public static void gameEven() {
         final int MAX_NUMBER = 100;
         String rules = "Answer 'yes' if the number is even, otherwise answer 'no'.";
-        String[] answers = new String[Engine.ROUNDS_COUNT];
-        String[] questions = new String[Engine.ROUNDS_COUNT];
+        String[][] questionsAndAnswers = new String[Engine.ROUNDS_COUNT][2];
         for (var i = 0; i < Engine.ROUNDS_COUNT; i++) {
             int randomNumber = ThreadLocalRandom.current().nextInt(0, MAX_NUMBER + 1);
-            questions[i] = String.valueOf(randomNumber);
+            questionsAndAnswers[i][0] = String.valueOf(randomNumber);
             if (randomNumber % 2 == 0) {
-                answers[i] = "yes";
+                questionsAndAnswers[i][1] = "yes";
             } else {
-                answers[i] = "no";
+                questionsAndAnswers[i][1] = "no";
             }
         }
-        Engine.runGame(rules, questions, answers);
+        Engine.runGame(rules, questionsAndAnswers);
     }
 }

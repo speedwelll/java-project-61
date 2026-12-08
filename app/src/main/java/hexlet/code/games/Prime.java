@@ -27,13 +27,12 @@ public class Prime {
     public static void gamePrime() {
         final int MAX_NUMBER = 100;
         String rules = "Answer 'yes' if given number is prime. Otherwise answer 'no'.";
-        String[] answers = new String[Engine.ROUNDS_COUNT];
-        String[] questions = new String[Engine.ROUNDS_COUNT];
+        String[][] questionsAndAnswers = new String[Engine.ROUNDS_COUNT][2];
         for (var i = 0; i < Engine.ROUNDS_COUNT; i++) {
             int randomNumber = ThreadLocalRandom.current().nextInt(0, MAX_NUMBER + 1);
-            questions[i] = randomNumber + "";
-            answers[i] = isPrime(randomNumber) ? "yes" : "no";
+            questionsAndAnswers[i][0] = randomNumber + "";
+            questionsAndAnswers[i][1] = isPrime(randomNumber) ? "yes" : "no";
         }
-        Engine.runGame(rules, questions, answers);
+        Engine.runGame(rules, questionsAndAnswers);
     }
 }
