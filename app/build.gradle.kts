@@ -1,5 +1,4 @@
 plugins {
-    id("java")
     application
     id("com.diffplug.spotless") version "8.12.0"
 }
